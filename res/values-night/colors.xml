@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<!-- Background -->
+	<color name="background">#121212</color>
+	
+	<!-- Text colors -->
+	<color name="textPrimary">#BBBBBB</color>
+	<color name="textActive">#FF5555</color>
+	
+	<!-- Menu -->
+	<color name="menuDivider">#333333</color>
+</resources>

@@ -1,0 +1,144 @@
+# -------------------------------------------------------------------
+# VISUAL STUDIO / .NET / C#
+# -------------------------------------------------------------------
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+*.log
+*.pdb
+*.suo
+
+# User-specific files
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio 2017+ .vs/ folder (where solution settings are stored)
+.vs/
+!/.vs/
+# Exclude all files in .vs/ except for the few exceptions that may be needed
+.vs/*
+!/.vs/SolutionName/v17/.suo # Example of keeping specific user files if needed, generally excluded
+
+# NuGet packages
+packages/
+# Restore packages folder (when using Paket or similar)
+.nuget/
+NuGet.Config
+nuget.exe
+
+# Resharper / Rider files
+*.ReSharper.user
+_ReSharper.*/
+*.DotSettings.user
+
+# TFS temporary files
+*_i.pdb
+*.aps
+*.bsc
+*.sbr
+*.lib
+*.ncb
+*.tlb
+*.tlh
+*.bak
+*.cache
+*.obj
+*.rsp
+
+# Test results
+TestResults/
+.trx
+
+# -------------------------------------------------------------------
+# VISUAL STUDIO CODE
+# -------------------------------------------------------------------
+
+# VS Code temporary files and configurations
+.vscode/
+
+# Ignore everything in .vscode/ except for the few configuration files we DO want to track.
+.vscode/*
+
+# Keep files that configure the project for other developers
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/c_cpp_properties.json
+
+# -------------------------------------------------------------------
+# ANDROID STUDIO / GRADLE
+# -------------------------------------------------------------------
+
+# Gradle files
+.gradle/
+build/
+*.gradle.kts.metadata
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+.gradletasknamecache
+
+# Local configuration file (sdk/ndk path, etc)
+local.properties
+
+# Android Studio generated files
+*.iml
+.idea/
+!.idea/codeStyles/
+!.idea/runConfigurations/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.ap_
+*.aab
+
+# Proguard files
+proguard/
+
+# Log files
+*.log
+
+# Android Studio Navigation editor temp files
+.navigation/
+
+# Android Studio captures folder
+captures/
+
+# Keystore files (do not add your release keystore here!)
+*.jks
+*.keystore
+
+# Google Services (e.g. APIs or Firebase)
+google-services.json
+
+# Freeline
+freeline.py
+freeline/
+freeline_project_description.json
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+fastlane/readme.md
+
+# NDK
+obj/
+
+# -------------------------------------------------------------------
+# REMOBJECTS ELEMENTS
+# -------------------------------------------------------------------
+
+# Elements user-specific files
+*.elements.user
+*.sln.water.cache
+*.sln.water.user
+*.sln.fire.cache
+*.sln.fire.user

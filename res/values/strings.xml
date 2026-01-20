@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="app_name">RO.androidapplication7</string>
+	<string name="hello_world">Hello world. The magic happens here.</string>
+	<string name="main">Main</string>
+	<string name="other1">Other1</string>
+	<string name="other2">Other2</string>
+	<string name="other3">Other3</string>
+</resources>

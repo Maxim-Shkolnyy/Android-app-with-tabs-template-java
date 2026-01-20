@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+	<PropertyGroup>
+		<ProductVersion>3.5</ProductVersion>
+		<ProjectGuid>{A7B8C9D0-1E2F-3A4B-5C6D-7E8F9A0B1C2D}</ProjectGuid>
+		<OutputType>Library</OutputType>
+		<Configuration Condition="'$(Configuration)' == ''">Release</Configuration>
+		<n>RO.androidapplication7</n>
+		<RootNamespace>ro.androidapplication7</RootNamespace>
+		<BinaryName>RO.androidapplication7</BinaryName>
+	</PropertyGroup>
+	<PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+		<Optimize>False</Optimize>
+		<OutputPath>.\Bin\Debug</OutputPath>
+		<ConditionalDefines>DEBUG;TRACE;</ConditionalDefines>
+		<GenerateDebugInfo>True</GenerateDebugInfo>
+		<EnableAsserts>True</EnableAsserts>
+		<CpuType>anycpu</CpuType>
+		<EnableUnmanagedDebugging>True</EnableUnmanagedDebugging>
+		<AndroidDexMode>Standart</AndroidDexMode>
+		<GenerateAPKs>True</GenerateAPKs>
+	</PropertyGroup>
+	<PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+		<OutputPath>.\Bin\Release</OutputPath>
+		<CpuType>anycpu</CpuType>
+		<EnableUnmanagedDebugging>False</EnableUnmanagedDebugging>
+	</PropertyGroup>
+	<ItemGroup>
+		<Folder Include="Properties\" />
+		<Folder Include="res\" />
+		<Folder Include="res\values\" />
+		<Folder Include="res\values-night\" />
+		<Folder Include="res\layout\" />
+	</ItemGroup>
+	<ItemGroup>
+		<None Include="res\values\strings.xml">
+			<SubType>Content</SubType>
+		</None>
+		<None Include="res\values\styles.xml">
+			<SubType>Content</SubType>
+		</None>
+		<None Include="res\values\colors.xml">
+			<SubType>Content</SubType>
+		</None>
+		<None Include="res\values-night\colors.xml">
+			<SubType>Content</SubType>
+		</None>
+		<None Include="res\layout\main.xml">
+			<SubType>Content</SubType>
+		</None>
+		<None Include="res\layout\other.xml">
+			<SubType>Content</SubType>
+		</None>
+		<None Include="res\layout\menu_bar.xml">
+			<SubType>Content</SubType>
+		</None>
+		<None Include="res\drawable\icon.xml">
+			<SubType>Content</SubType>
+		</None>
+		<AndroidManifest Include="Properties\AndroidManifest.xml" />
+		<Compile Include="BaseActivity.java" />
+		<Compile Include="MainActivity.java" />
+		<Compile Include="Other1Activity.java" />
+		<Compile Include="Other2Activity.java" />
+		<Compile Include="Other3Activity.java" />
+	</ItemGroup>
+	<ItemGroup>
+		<Reference Include="android" />
+		<Reference Include="cooper">
+			<Private>True</Private>
+		</Reference>
+	</ItemGroup>
+	<Import Project="$(MSBuildExtensionsPath)\RemObjects Software\Elements\RemObjects.Elements.Cooper.Android.targets" />
+</Project>
