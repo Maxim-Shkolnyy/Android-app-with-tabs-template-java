@@ -1,23 +1,23 @@
-# Android Template with Navigation (Java)
+# Android Tabs Application Template (Java)
 
-## 🌙 Автоматична темна тема
+## Dark Theme Support
 
-Додаток автоматично слідує за системною темою Android.
+The application automatically follows the Android system theme.
 
 ```
-res/values/colors.xml        ← світла тема (білий фон, сірий текст)
-res/values-night/colors.xml  ← темна тема (темний фон, світлий текст)
+res/values/colors.xml        ← light theme (white background, gray text)
+res/values-night/colors.xml  ← dark theme (dark background, light text)
 ```
 
-| Колір | Світла | Темна |
-|-------|--------|-------|
+| Color | Light | Dark |
+|-------|-------|------|
 | background | #FFFFFF | #121212 |
 | textPrimary | #555555 | #BBBBBB |
 | textActive | #FF0000 | #FF5555 |
 
-**Як працює:** Android автоматично вибирає `values/` або `values-night/` залежно від системних налаштувань.
+Android automatically selects `values/` or `values-night/` based on system settings.
 
-## 📐 Fullscreen на всіх екранах
+## Fullscreen on All Screens
 
 ```xml
 <uses-sdk android:minSdkVersion="21" android:targetSdkVersion="34"/>
@@ -27,35 +27,36 @@ res/values-night/colors.xml  ← темна тема (темний фон, св�
     android:maxAspectRatio="2.5">
 ```
 
-## 🔄 DRY архітектура
+## DRY Architecture
 
 ```
-BaseActivity.java (45 рядків) — вся логіка меню + кольори
-├── MainActivity.java (8 рядків)
-├── Other1Activity.java (10 рядків)
-├── Other2Activity.java (10 рядків)
-└── Other3Activity.java (10 рядків)
+BaseActivity.java — all menu logic + color handling
+├── MainActivity.java
+├── Tab1Activity.java
+├── Tab2Activity.java
+└── Tab3Activity.java
 ```
 
-## 📁 Структура
+## Project Structure
+
 ```
 ├── res/
 │   ├── layout/
 │   │   ├── main.xml
-│   │   ├── other.xml
+│   │   ├── tab.xml
 │   │   └── menu_bar.xml
 │   ├── values/
-│   │   ├── colors.xml      ← світла тема
+│   │   ├── colors.xml      ← light theme
 │   │   ├── strings.xml
 │   │   └── styles.xml
 │   └── values-night/
-│       └── colors.xml      ← темна тема
+│       └── colors.xml      ← dark theme
 └── Properties/
     └── AndroidManifest.xml
 ```
 
-## 🎨 Як змінити кольори
+## Customizing Colors
 
-Редагуй обидва файли `colors.xml`:
-- `res/values/colors.xml` — для світлої теми
-- `res/values-night/colors.xml` — для темної теми
+Edit both `colors.xml` files:
+- `res/values/colors.xml` — for light theme
+- `res/values-night/colors.xml` — for dark theme
